@@ -1,0 +1,21 @@
+# Lexique
+
+Lexique turns French vocabulary practice into a series of battles. Type an answer or pick from four choices, spend Ink on buffs, and take on bosses as you study 47,402 cards.
+
+## Download
+
+- **[Windows x64](https://github.com/jayson1052/lexique/releases/latest/download/Lexique-Windows-x64.zip)** — Extract the entire ZIP and open `Windows/Lexique.exe`. Keep the files and folders together.
+- **[Mac with Apple silicon](https://github.com/jayson1052/lexique/releases/latest/download/Lexique-macOS-Apple-Silicon.zip)** — Unzip it and move `Lexique.app` to Applications.
+
+Progress is saved locally on each computer. The Windows version has not been tested on a real Windows PC yet.
+
+## If your computer shows a warning
+
+The apps are not signed with a paid developer certificate, so the first launch may be blocked.
+
+- **Windows** — Click **More info**, then **Run anyway**.
+- **Mac** — Try to open the app once, then go to **System Settings > Privacy & Security** and click **Open Anyway**.
+
+## Art credits
+
+Nemesis by [Vipr Games](https://vipr-games.itch.io/old-wizard). Angel slimes by sweetcharm.net. Monsters by CraftPix. Bosses by Batareya. Icons by Clockwork Raven. Magic circles by Mira Forge. Effects by PVFX Foundry. Merchant by Core Systems Asset Factory. The background, some spell sprites, the merchant and some boss art were made with AI.
