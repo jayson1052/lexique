@@ -4,7 +4,7 @@ Lexique turns French vocabulary practice into a series of battles. Type an answe
 
 ## Download
 
-- **[Windows x64](https://github.com/jayson1052/lexique/releases/latest/download/Lexique-Windows-x64.zip)** — Extract the entire ZIP and open `Windows/Lexique.exe`. Keep the files and folders together.
+- **[Windows x64](https://github.com/jayson1052/lexique/releases/download/v1.0.0/Lexique-Windows-x64.zip)** (version 1.0.0) — Extract the entire ZIP and open `Windows/Lexique.exe`. Keep the files and folders together. You can also help test [1.1.0 beta 5](https://github.com/jayson1052/lexique/releases/tag/v1.1.0-beta.5).
 - **[Mac with Apple silicon](https://github.com/jayson1052/lexique/releases/latest/download/Lexique-macOS-Apple-Silicon.zip)** — Unzip it and move `Lexique.app` to Applications.
 
 Progress is saved locally on each computer. The Windows version has not been tested on a real Windows PC yet.
