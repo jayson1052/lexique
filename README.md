@@ -18,4 +18,4 @@ The apps are not signed with a paid developer certificate, so the first launch m
 
 ## Art credits
 
-Nemesis by [Vipr Games](https://vipr-games.itch.io/old-wizard). Angel slimes by sweetcharm.net. Monsters by CraftPix. Bosses by Batareya. Icons by Clockwork Raven. Magic circles by Mira Forge. Effects by PVFX Foundry. Merchant by Core Systems Asset Factory. The background, some spell sprites, the merchant and some boss art were made with AI.
+Monsters by CraftPix, bosses by Batareya and Nemesis by [Vipr Games](https://vipr-games.itch.io/old-wizard). Since 1.2.0 their pictures are regenerated from those sprites. Angel slimes by sweetcharm.net. Icons by Clockwork Raven. Magic circles by Mira Forge. Effects by PVFX Foundry. Merchant by Core Systems Asset Factory. The background, some spell sprites, the merchant and some boss art were made with AI. The regions in 1.2.0 are painted over that background by code.
